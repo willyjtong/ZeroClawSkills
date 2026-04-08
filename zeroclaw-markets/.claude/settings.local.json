@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p ~/.zeroclaw/workspace/skills/zeroclaw-markets)",
+      "Read(//Users/youjun.tong/.zeroclaw/workspace/**)"
+    ]
+  }
+}
